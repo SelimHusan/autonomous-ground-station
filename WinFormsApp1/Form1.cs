@@ -104,16 +104,16 @@ namespace WinFormsApp1
             catch (Exception hata) { MessageBox.Show("Kayıt hatası: " + hata.Message); }
         }
 
-        // OTOMOBİL MODU -> Senin kameralı dolu Form2 ekranını açar, Form1'i gizler
+        // OTOMOBİL MODU 
         private void btnOtomobilModu_Click(object sender, EventArgs e)
         {
-            // Form2 yerine artık doğrudan senin boş olan FormOtomobil ekranını açıyoruz
+            
             FormOtomobil frmOto = new FormOtomobil(this);
             frmOto.Show();
             this.Hide(); // Form1'i gizle
         }
 
-        // İHA MODU -> Boş duran FormIHA'yı açar, Form1'i gizler
+        // İHA MODU 
         private void btnIHAModu_Click(object sender, EventArgs e)
         {
             FormIHA frmIha = new FormIHA(this);
@@ -121,12 +121,12 @@ namespace WinFormsApp1
             this.Hide();
         }
 
-        // KALİBRASYON MODU -> Bu da senin kameralı dolu Form2 ekranını açar, Form1'i gizler
+        // KALİBRASYON MODU
         private void btnKalibrasyon_Click(object sender, EventArgs e)
         {
             Form2 f2 = new Form2();
-            f2.Show(this); // Form1'i, Form2'nin sahibi olarak kaydeder
-            this.Hide();   // Ana menüyü gizler
+            f2.Show(this);
+            this.Hide();   
         }
     }
 }
